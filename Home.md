@@ -7,7 +7,7 @@ Team: Jiaoyang Xu, Linus Zhang, Mingzhou Yue, and Zhichen Ni (Team 111)
 ## Sub-project Details
 
 1. [Requirements](Requirements)
-2. [Analysis and Desgin](Analysis and Design)
+2. [Analysis and Design](Analysis and Design)
 3. [Implementation](Implementation)
 4. [Testing](Testing)
 
