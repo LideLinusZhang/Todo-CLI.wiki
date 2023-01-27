@@ -11,13 +11,6 @@ Team: Jiaoyang Xu, Linus Zhang, Mingzhou Yue, and Zhichen Ni (Team 111)
 3. [Implementation](Implementation)
 4. [Testing](Testing)
 
-## Sprints
-
-* [Sprint 1](Sprint%201)
-* [Sprint 2](Sprint%202)
-* [Sprint 3](Sprint%203)
-* [Sprint 4](Sprint%204)
-
 ## Usage Instructions
 
 Before using this tool, you must have Java 18 or higher version installed on your computer if you choose to use the JVM version. For the native image, your computer must be running 64-bit Windows 10 or higher, or Linux.
